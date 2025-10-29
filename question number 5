@@ -1,0 +1,19 @@
+# global  variable
+counter=0
+def counter_increment():#  define the function
+    '''increment the global counter by 1.'''
+    global counter # use global variable counter
+    counter +=1
+    def get_counter():
+        '''return the current counter value'''
+        return counter
+    def reset_counter():
+        '''reset the counter to 0.'''
+        global counter
+        counter=0
+print("counter after increment:() 5")
+print("counter after reset:()")
+
+    
+
+
